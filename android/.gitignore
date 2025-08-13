@@ -1,0 +1,29 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+
+# Build outputs
+build/
+ios/Pods/
+.cxx/
+android/app/build/
+android/.gradle/
+
+# Local configs (should not be committed)
+android/local.properties
+android/key.properties
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Misc
+captures/
+GeneratedPluginRegistrant.java
+
+# Keystore (never share!)
+**/*.keystore
+**/*.jks
